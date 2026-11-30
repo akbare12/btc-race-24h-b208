@@ -8,4 +8,4 @@ Five layers. L1 measures 60-bar volatility (RMS of the last 120 absolute returns
 
 ## Grade-local
 
-PENDING — grade-local result will be recorded here after the first graded run.
+- Commit `8fcd0fcaa1ec5b0fc32cb4317b9047677ef49be4` (rev1): net PnL **+$7.209042**, 4 trades, win rate 100%, max drawdown 0.47%, 0 rejected, fee $0.403765. Guardrails met. L1 regrade reproduced byte for byte. action_log_sha256 `1315d67f62dab07aa285de788bba4a46e9d3c155501c336181d83c8d9e33432e`.
